@@ -1,0 +1,15 @@
+﻿# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Secrets
+config/opensky_oauth.json
+config/snowflake.env
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
